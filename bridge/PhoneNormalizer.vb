@@ -2002,8 +2002,8 @@ Public Module PhoneNormalizer
     ''' (UCS2); user data is the segment as UTF-16BE hex, its length
     ''' counted in octets. (Round 56) When udhTotal > 1 the segment
     ''' is one part of a CONCATENATED message: first octet 41
-    ''' (UDHI set) and a 6-octet header 05 00 03 <ref> <total>
-    ''' <seq> (8-bit reference, same for every part of the
+    ''' (UDHI set) and a 6-octet header 05 00 03 ref total
+    ''' seq (8-bit reference, same for every part of the
     ''' message) prepended to the user data; UDL counts the
     ''' header octets too. A call without UDH arguments builds
     ''' exactly the old single-segment PDU (first octet 01).

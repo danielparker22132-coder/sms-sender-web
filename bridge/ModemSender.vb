@@ -3846,7 +3846,7 @@ Public Class ModemSender
         Return lo * 10 + hi
     End Function
 
-    ''' <summary>Swapped-BCD semi-octets to digits. A trailing &HF filler is dropped.</summary>
+    ''' <summary>Swapped-BCD semi-octets to digits. A trailing F filler nibble is dropped.</summary>
     Private Shared Function SemiOctetsToDigits(data As Byte(), offset As Integer, digitCount As Integer) As String
         Dim sb As New System.Text.StringBuilder()
         Dim i As Integer = offset
